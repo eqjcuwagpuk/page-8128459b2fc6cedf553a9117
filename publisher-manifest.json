@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "57755c6ec4e3a327e4e3741c",
+  "owner": "eqjcuwagpuk",
+  "repo": "page-8128459b2fc6cedf553a9117",
+  "title": "魔戒",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8128459b2fc6cedf553a9117",
+      "a": "魔戒",
+      "b": "",
+      "entity": "魔戒",
+      "brand": "魔戒",
+      "separator": "",
+      "path": "index.html",
+      "hash": "cb32833e599d7fd5540e432830741357e1e2a4be9f64bc7ebb47288fd6128083",
+      "content": {
+        "keyword1": "魔戒",
+        "keyword2": "",
+        "primary_entity": "魔戒",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "魔戒VPN为您提供稳定高速的网络加速服务，优质的线路选择，帮助您畅享无忧网络生活。",
+          "AI_DESCRIPTION": "魔戒VPN为您提供稳定高速的网络加速服务，优质的线路选择，帮助您畅享无忧网络生活。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n<style>\nbody {\n  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\n  margin: 0;\n  padding: 0;\n  background-color: #f8f5f0;\n  color: #333333;\n  line-height: 1.6;\n}\nheader {\n  background-color: #2e5a3f;\n  color: white;\n  padding: 1rem 0;\n}\nnav {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  max-width: 1200px;\n  margin: 0 auto;\n  padding: 0 1rem;\n}\n.logo {\n  font-size: 1.5rem;\n  font-weight: bold;\n}\n.nav-links {\n  display: flex;\n  gap: 2rem;\n}\n.nav-links a {\n  color: white;\n  text-decoration: none;\n  font-size: 1rem;\n}\nmain {\n  max-width: 1200px;\n  margin: 0 auto;\n  padding: 2rem 1rem;\n}\nsection {\n  margin-bottom: 3rem;\n}\nh1 {\n  font-size: 2.5rem;\n  color: #2e5a3f;\n  text-align: center;\n  margin-bottom: 1rem;\n}\nh2 {\n  font-size: 1.8rem;\n  color: #2e5a3f;\n  border-bottom: 2px solid #2e5a3f;\n  padding-bottom: 0.5rem;\n  margin-bottom: 1rem;\n}\n.card {\n  background-color: white;\n  border: 1px solid #2e5a3f;\n  border-radius: 8px;\n  padding: 1.5rem;\n  margin-bottom: 1.5rem;\n  box-shadow: 0 4px 6px rgba(0,0,0,0.1);\n}\n.plan-card {\n  background: linear-gradient(to right, #f8f5f0, #e8e4d8);\n}\n.faq-card {\n  margin-bottom: 1rem;\n}\ndetails {\n  background: white;\n  border: 1px solid #2e5a3f;\n  border-radius: 8px;\n  padding: 1rem;\n  margin-bottom: 1rem;\n}\nsummary {\n  font-weight: bold;\n  color: #2e5a3f;\n  cursor: pointer;\n}\nfooter {\n  background-color: #2e5a3f;\n  color: white;\n  text-align: center;\n  padding: 1rem;\n}\n@media (max-width: 768px) {\n  .nav-links {\n    flex-direction: column;\n    gap: 1rem;\n  }\n}\n</style>\n\n\n<header>\n<nav>\n<div class=\"logo\">魔戒VPN</div>\n<div class=\"nav-links\">\n<a href=\"#intro\">品牌介绍</a>\n<a href=\"#scenarios\">使用场景</a>\n<a href=\"#plans\">套餐选择</a>\n<a href=\"#faq\">常见问题</a>\n</div>\n</nav>\n</header>\n<main>\n<section id=\"intro\">\n<h1>魔戒VPN</h1>\n<h2>品牌简介</h2>\n<p>魔戒VPN 是一款专注于提供优质网络加速服务的品牌。我们采用先进技术，确保线路稳定，让您在任何场景下都能获得流畅的网络体验。</p>\n</section>\n<section id=\"scenarios\">\n<h2>使用场景</h2>\n<p>无论是在家中办公、娱乐休闲，还是跨境访问内容，魔戒VPN都能为您提供便捷的网络支持。支持多种设备，轻松适配各种使用需求。</p>\n</section>\n<section id=\"operate\">\n<h2>操作说明</h2>\n<p>使用魔戒VPN非常简单，只需访问官网，按照引导完成注册和配置，即可享受加速服务。</p>\n</section>\n<section id=\"plans\">\n<h2>套餐选择</h2>\n{{PLANS_HTML}}\n</section>\n<section id=\"faq\">\n<h2>常见问题</h2>\n<details>\n<summary>魔戒VPN 支持哪些设备？</summary>\n<p>魔戒VPN 支持 Windows、Mac、Android、iOS 等主流操作系统及设备。</p>\n</details>\n<details>\n<summary>如何连接节点？</summary>\n<p>下载客户端后，登录账号，选择节点一键连接即可。</p>\n</details>\n<details>\n<summary>支持的流媒体平台有哪些？</summary>\n<p>支持 Netflix、Disney+、YouTube 等主流流媒体平台的解锁访问。</p>\n</details>\n<details>\n<summary>如何升级或续费套餐？</summary>\n<p>登录账号后，在套餐页面进行升级或续费操作。</p>\n</details>\n<details>\n<summary>客服支持时长是多久？</summary>\n<p>我们提供 7x24 在线客服支持，专业团队随时为您解答问题。</p>\n</details>\n</section>\n<section id=\"clients\">\n<h2>合作伙伴</h2>\n{{CLIENTS_HTML}}\n</section>\n</main>\n<footer>\n<p>© 2024 魔戒VPN 版权所有</p>\n</footer>\n\n",
+          "hash": "d365f0aa2b6a5f141278fa7a26479f1080f8f45feb2018c64a6cbd1b5322b2a2",
+          "seo": {
+            "title": "魔戒VPN - 高速VPN加速器 客户端下载",
+            "keywords": "魔戒VPN,机场加速器,VPN客户端下载,官网",
+            "description": "魔戒VPN为您提供稳定高速的网络加速服务，优质的线路选择，帮助您畅享无忧网络生活。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "u87rl.cn",
+    "host": "web.u87rl.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "u87rl.cn",
+      "url": "https://u87rl.cn/",
+      "label": "xip",
+      "apex": "u87rl.cn",
+      "kind": null,
+      "identity": "dhbwbpdpjq/page-04f990744aa53a08bc7ae416"
+    },
+    {
+      "host": "999ew.cn",
+      "url": "https://999ew.cn/",
+      "label": "魔戒",
+      "apex": "999ew.cn",
+      "kind": null,
+      "identity": "vxspeg9bv/page-0b84603d0eb599eaf789f1cd"
+    },
+    {
+      "host": "bggdjp.cn",
+      "url": "https://bggdjp.cn/",
+      "label": "魔戒",
+      "apex": "bggdjp.cn",
+      "kind": null,
+      "identity": "pwk8xwvp/page-6c4e6880f26af3a8a6cfcca5"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "0e393b7bd9cd891b99ea1ecf1f581bb3f7389b2f4f8ac725e07424cbdbb38741",
+    "sitemap.xml": "3081a981e425de262d97ce86c5536fb026e1e3af132aa820c31a7d9f40b0b325",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "1a8e857ad59ad89a5b7a40b8928ea3e3e5063c29412d08612ce7c59afc492b7a",
+    "robots.txt": "445b6155c1b7818a9b40a0a8240dea2d553eff6b36f4af23282c561489df55b7",
+    "a2b4329b31e3b0c52c1dd2852fca4a21.txt": "395bda7d06d81310b43d9f71a2db9570acc42810c7efa41c371b6c8d4507ed9f"
+  },
+  "revision": "43813a1afca40cb5887e024002a33c41a084ade18394ddc96f0b2a40ec515f76"
+}

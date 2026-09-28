@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web.u87rl.cn/sitemap.xml
